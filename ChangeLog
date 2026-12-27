@@ -56,7 +56,7 @@
 	  https://github.com/royhills/arp-scan/pull/185
 
 	* configure.ac, m4/*: Move local autoconf macros from acinclude.m4
-	  to seperate files under m4/, which is specified with
+	  to separate files under m4/, which is specified with
 	  AC_CONFIG_MACRO_DIRS in configure.ac. configure.ac now requires
 	  at least autoconf 2.70 (was previously 2.69).
 
@@ -563,7 +563,7 @@
 2022-09-03 Roy Hills <royhills@hotmail.com>
 
 	* arp-scan.c: Allow MAC addresses in mac-vendor.txt to use either lower
-	  or uppercase hex digits and ignore any seperator characters e.g. ":"
+	  or uppercase hex digits and ignore any separator characters e.g. ":"
 	  or "-". This allows normal format MAC addresses such as those output
 	  by arp-scan to be used directly in the mac-vendor.txt file.
 

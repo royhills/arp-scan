@@ -1175,7 +1175,7 @@ usage(void) {
    printf("The data type for option arguments is shown by a letter in angle brackets: \n");
    printf("\n");
    printf("<s> Character string.\n");
-   printf("<i> Decimal integer, or hex if preceeded by 0x e.g. 2048 or 0x800.\n");
+   printf("<i> Decimal integer, or hex if preceded by 0x e.g. 2048 or 0x800.\n");
    printf("<f> Floating point decimal number.\n");
    printf("<m> MAC address, e.g. 01:23:45:67:89:ab or 01-23-45-67-89-ab (case insensitive)\n");
    printf("<a> IPv4 address e.g. 10.0.0.1\n");
@@ -1226,7 +1226,7 @@ usage(void) {
    printf("\t\t\tvendor mapping files are not used. Only the ${ip}\n");
    printf("\t\t\tand ${mac} fields are available for the --format\n");
    printf("\t\t\toption if --quiet is specified.\n");
-   printf("\n--plain or -x\t\tSupress header and footer text.\n");
+   printf("\n--plain or -x\t\tSuppress header and footer text.\n");
    printf("\t\t\tOnly display the responding host details. Useful if\n");
    printf("\t\t\tthe output will be parsed by a script.\n");
    printf("\n--ignoredups or -g\tDon't display duplicate packets.\n");
