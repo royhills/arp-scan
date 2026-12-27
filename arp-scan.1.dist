@@ -164,7 +164,7 @@ angle brackets. The letter indicates the type of data that is expected:
 .IP \fB<s>\fP
 Character string.
 .IP \fB<i>\fP
-Decimal integer, or hex if preceeded by 0x e.g. 2048 or 0x800.
+Decimal integer, or hex if preceded by 0x e.g. 2048 or 0x800.
 .IP \fB<f>\fP
 Floating point decimal number.
 .IP \fB<m>\fP
@@ -236,7 +236,7 @@ Only the \fI${ip}\fP and \fI${mac}\fP fields are available for the \fB--format\f
 option if \fB--quiet\fP is specified.
 .TP
 .BR --plain " or " -x
-Supress header and footer text.  Only display the responding host details.
+Suppress header and footer text.  Only display the responding host details.
 Useful if the output will be parsed by a script.
 .TP
 .BR --ignoredups " or " -g
